@@ -2,7 +2,7 @@
 
 source 'https://rubygems.org'
 
-gem 'raindeer', '~> 1.2', '>= 1.2.1'
+gem 'raindeer', '~> 1.3', '>= 1.3.1'
 gem 'sqlite3'
 
 group :development do
